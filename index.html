@@ -486,7 +486,7 @@ body.klt-light{--bg:#f3f6f9;--panel:#ffffff;--panel2:#edf3f8;--text:#17283a;--mu
 <body>
 <div id="appRoot" class="app">
 <header class="topbar"><div class="brand">Korfbal Live Tagger</div><div class="topcontrols"><div class="segment" aria-label="Weergave"><button id="normalModeButton" type="button">Normaal</button><button id="tabletModeButton" type="button">Tablet</button><button id="phoneModeButton" type="button">Telefoon</button></div><button id="infoButton" class="info-button" type="button" aria-label="Versie-informatie" title="Versie-informatie"><span aria-hidden="true">i</span></button></div></header>
-<main id="mainContent"></main><footer class="app-footer" aria-label="Copyright">Versie 1.26112026.1.S - © K.B.</footer>
+<main id="mainContent"></main><footer class="app-footer" aria-label="Copyright">Versie 1.30112026.1.S - © K.B.</footer>
 <div id="modalLayer"></div><div id="toastRegion" aria-live="polite"></div><input id="backupFileInput" class="sr-only" type="file" accept="application/json,.json"><input id="xgProfileFileInput" class="sr-only" type="file" accept="application/json,.json" aria-label="xG-profiel laden"><input id="historicalFilesInput" type="file" class="sr-only" multiple accept=".csv,.json,text/csv,application/json" aria-label="Historische wedstrijden en xG-profielen laden">
 </div>
 <div id="historicalReportPrintRoot"></div>
@@ -1774,7 +1774,14 @@ function finishedReturnStateSnapshot2412(){
   const renderLiveWithHighlight=renderLive;
   renderLive=function(){renderLiveWithHighlight();ensureHighlightTagButton();};
 
+
+function syncVisibleVersion(){const footer=document.querySelector(".app-footer");if(footer)footer.textContent=`Versie ${APP_VERSION} - © K.B.`;document.title=`Korfbal Live Tagger - Versie ${APP_VERSION}`;}
+function validateVersionPresentation(){const diagnostics=[];const footer=document.querySelector(".app-footer");if(footer&&!footer.textContent.includes(APP_VERSION))diagnostics.push("FOOTER_VERSION_MISMATCH");if(!document.title.includes(APP_VERSION))diagnostics.push("DOCUMENT_TITLE_VERSION_MISMATCH");if(RELEASE_HISTORY?.[0]?.version!==APP_VERSION)diagnostics.push("RELEASE_HISTORY_VERSION_MISMATCH");return diagnostics;}
+function validateReleaseInformationDutch(){const diagnostics=[];const entry=RELEASE_HISTORY?.[0];for(const section of ["algemeen","wedstrijd","historisch","changes"]){for(const sentence of entry?.[section]||[]){const text=String(sentence).trim();if(!text||!/^[A-ZÀ-Ý]/.test(text)||!/[.!?]$/.test(text))diagnostics.push(`RELEASE_INFO_NL_${section.toUpperCase()}`);}}return diagnostics;}
+function enforceReleasePresentationContract(){syncVisibleVersion();const diagnostics=[...validateVersionPresentation(),...validateReleaseInformationDutch()];if(diagnostics.length)console.warn("DIAGNOSTIC / QA: versiepresentatie",diagnostics);}
+
   initializeApp();
+  enforceReleasePresentationContract();
   if(startupCompleted!==true)console.warn("DIAGNOSTIC / QA: initializeApp niet compleet");
     if(!startupDiagnostics.selfTestsCompleted||!startupDiagnostics.initializeCompleted||!startupDiagnostics.renderCompleted)console.warn("DIAGNOSTIC / QA: diagnostiek niet compleet");
     if(!document.getElementById("homeNewMatch")||!document.getElementById("homeHistorical"))console.warn("DIAGNOSTIC / QA: startscherm ontbreekt");
