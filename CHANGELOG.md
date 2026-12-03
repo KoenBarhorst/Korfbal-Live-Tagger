@@ -1,4 +1,65 @@
 # Changelog
+
+## 1.03122026.4.U
+
+### Opgelost
+- Als jullie de uitploeg zijn, begint de 1e helft weer volgens de spelregels met de bal bij de thuisploeg: de balk toont **Wij verdedigen** en het gekozen eerste aanvalsvak valt aan zodra jullie de bal krijgen. Een oudere versie gaf jullie altijd de eerste aanval, ook als uitploeg. Thuiswedstrijden veranderen niet.
+- Na Undo of Back-up herstellen telt een terugkeer op een lege plek na een gele kaart weer mee als wissel. Eerder zakte het aantal gebruikte wissels dan één terug, waardoor je onterecht een extra wissel kreeg.
+- Na het downloaden van de ZIP blijft het downloadsymbool op de knop **Alles downloaden (.zip)** staan.
+
+### Nieuw en verbeterd
+- Op het eindscherm staat een groen vinkje op **Alles downloaden (.zip)**, **Back-up opslaan**, **CSV exporteren** en **xG-profiel downloaden** zodra dat bestand na het einde van de wedstrijd is gedownload. Het vinkje blijft na het herladen staan. Een bestand van vóór het einde van de wedstrijd krijgt geen vinkje.
+- De uitleg bij **Welk vak valt als eerste aan?** noemt nu wie elke helft met de bal begint.
+
+### Ongewijzigd
+- De 2e helft begint zoals voorheen bij de uitploeg, met het vak dat de 1e helft in de aanval eindigde.
+- De CSV-export, de berekeningen en de historische analyse zijn niet gewijzigd.
+
+## 1.03122026.3.U
+
+### Nieuw en verbeterd
+- Tijdens een helft blijft het scherm van je telefoon of tablet aan, zodat het niet op slot gaat terwijl je registreert. In de rust en na de wedstrijd mag het scherm weer uit. Dit werkt als de browser het ondersteunt; anders verandert er niets.
+- In de rust staat boven het veld een herinnering om een back-up op te slaan, met de knop **Back-up opslaan**. Na het downloaden toont de balk een vinkje met *Back-up gedownload*.
+- De app onthoudt per wedstrijd welke bestanden zijn gedownload, ook na het herladen van de app. De waarschuwingen bij Terug naar startscherm en Nieuwe wedstrijd starten kloppen daardoor ook na het herladen.
+- Een back-up of ZIP telt alleen als veilige kopie als hij na de laatste wedstrijdactie is gemaakt. Een back-up uit de rust is dus niet genoeg voor het einde van de wedstrijd.
+
+### Opgelost
+- In de lichte weergave is de uitgeschakelde knop Balverlies, bijvoorbeeld in de rust, weer leesbaar.
+
+### Ongewijzigd
+- De CSV-export, de berekeningen en de historische analyse zijn niet gewijzigd.
+
+## 1.03122026.2.U
+
+### Opgelost
+- Een expliciete strafworp krijgt weer altijd de vaste strafworp-xG van 0,83 en telt overal als Strafworp. Strafworpen die met 1.30112026.1.S, 1.30112026.1.N of 1.03122026.1.U een foutieve xG kregen, worden bij het herstellen of inlezen gecorrigeerd.
+- Eerste helft beëindigen via Meer werkt volledig en toont bij een voortijdig einde één duidelijke waarschuwing met de huidige speeltijd.
+- Na het herladen van de app, bijvoorbeeld tijdens de rust, reageren Start 2e helft en de andere wedstrijdknoppen weer direct.
+- Alles downloaden (.zip) bevat daadwerkelijk het Excelbestand met de highlights.
+- Undo na een highlight laat geen onterechte goal meer in de stand achter, en een highlight neemt altijd de juiste stand over.
+- Na het downloaden van de ZIP waarschuwt Terug naar startscherm niet langer ten onrechte.
+- De Safari-tips voor afdrukken en bewaren als PDF verschijnen weer op iPhone, iPad en Safari op de Mac.
+
+### CSV-export
+- De spelers per aanval (`attack_participant_ids`, `attack_participant_names`) blijven bewaard, ook nadat Undo is gebruikt.
+- `own_substitutions_remaining` en `opponent_substitutions_remaining` tonen per regel de resterende wissels op dat moment in plaats van de stand bij het exporteren.
+- `timeout_duration_seconds` bevat de werkelijke duur van de time-out in seconden.
+
+### Nieuw en verbeterd
+- De lichte weergave is voor alle schermen uitgewerkt, wordt zonder waarschuwing ingeschakeld en op het apparaat onthouden.
+- De knop voor donker en licht is een korfbal: blauw met geel (donker) en oranje met wit (licht).
+- I-knoppen met uitleg bij onderdelen waar dat helpt; de bovenbalk toont waar je bent.
+- De knoppen links naast het veld staan in groepen (Klok, Wissels & kaarten, Overzicht) en hebben allemaal een symbool; Time-out staat onder Pauze en de wisselknoppen Eigen en Tegen staan naast elkaar.
+- De wisselknoppen tonen een teller met het aantal gebruikte wissels; de teller wordt rood als alle wissels zijn gebruikt.
+- Op het scorebord staat een korfbal bij de ploeg die in balbezit is.
+- Zolang de klok stilstaat, is Hervatten groen en staat de klok in oranje met de toevoeging gepauzeerd.
+- Het kaartsymbool is schuin half geel en half rood; de balk Wij vallen aan of Wij verdedigen heeft een eigen kleur en symbool.
+- Highlight taggen toont hoeveel highlights zijn getagd.
+- De wizardstappen tonen hun naam: Teams, Spelers, Opstelling en Start.
+- De knoppen voor de beweging bij een schot heten Stilstaand en In beweging (in de CSV blijven de waarden `static` en `dynamic`).
+- Een afgelopen wedstrijd is na het herladen weer te openen via Afgelopen wedstrijd openen. Nieuwe wedstrijd starten waarschuwt als van die wedstrijd in deze sessie nog geen back-up of ZIP is gedownload.
+- De GitHub-versie is installeerbaar als webapp en werkt na het eerste bezoek ook offline.
+
 ## 1.03122026.1.U
 - Releaseversie en zichtbare versievelden gelijkgetrokken.
 - Vaste releasestructuur toegevoegd: ZIP plus losse zelfstandige HTML-testversie.
