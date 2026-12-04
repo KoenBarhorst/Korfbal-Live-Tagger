@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.04122026.2.U
+
+### Opgelost
+- Zonekaarten in de historische analyse en het PDF-rapport tonen in de percentagestand uitsluitend percentages. Bij minder dan 3 kansen geven een sterretje en grijze kleur aan dat het percentage minder betrouwbaar is.
+- In tabellen blijft bij minder dan 3 kansen het aantal goals/kansen staan.
+
 ## 1.04122026.1.U
 
 ### Nieuw en verbeterd

@@ -1,6 +1,6 @@
 # Korfbal Live Tagger
 
-Versie 1.04122026.1.U
+Versie 1.04122026.2.U
 
 Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpunten, balbezit, wissels, time-outs, kaarten en highlights vast te leggen. Na de wedstrijd analyseer je één of meerdere wedstrijden, met xG (expected goals), heatmaps, scoreverloop en een afdrukbaar rapport.
 
@@ -11,7 +11,7 @@ Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpu
 3. Tik tijdens de wedstrijd op het veld om een kans vast te leggen. Weet je bij een kans van de tegenstander niet wie verdedigde, kies dan **Onbekend**. De knoppen links staan in de groepen Klok, Wissels & kaarten en Overzicht. Houd je de tablet rechtop (weergave Tablet), dan staan de live statistieken onder het veld. Tijdens een helft blijft het scherm aan, als de browser dat ondersteunt.
 4. In de rust staat boven het veld een herinnering om een back-up op te slaan.
 5. Download na afloop **Alles downloaden (.zip)**: de CSV, de back-up, het xG-profiel en een Excelbestand met de highlights. Een groen vinkje op een knop laat zien dat dat bestand na het einde van de wedstrijd al is gedownload.
-6. Laad voor de analyse via **Historische wedstrijd(en) laden** de bestanden van één of meer wedstrijden. Onder **Rapport** maak je een PDF voor je spelers. Elke pagina toont bovenaan de wedstrijd (of bij meerdere wedstrijden de periode) en onderaan een korte uitleg van K, G, xG en Goals − xG. Bij minder dan 3 kansen staat er goals/kansen, bijvoorbeeld 1/2, in plaats van een percentage.
+6. Laad voor de analyse via **Historische wedstrijd(en) laden** de bestanden van één of meer wedstrijden. Onder **Rapport** maak je een PDF voor je spelers. Elke pagina toont bovenaan de wedstrijd (of bij meerdere wedstrijden de periode) en onderaan een korte uitleg van K, G, xG en Goals − xG. Bij minder dan 3 kansen staat buiten de zonekaarten goals/kansen, bijvoorbeeld 1/2. Zonekaarten tonen altijd percentages in de percentagestand; bij minder dan 3 kansen zijn die minder betrouwbaar en herkenbaar aan een sterretje en een grijze zone.
 
 Bij onderdelen met een i-knop staat uitleg in de app zelf.
 
@@ -42,7 +42,7 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 | Pad | Inhoud |
 |---|---|
 | `index.html` | De volledige app. Opmaak en programmacode staan in dit ene bestand, zodat de app ook los en offline werkt. |
-| `Korfbal Live Tagger - Versie 1.04122026.1.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
+| `Korfbal Live Tagger - Versie 1.04122026.2.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
 | `manifest.webmanifest`, `service-worker.js` | Installeren als webapp en offline gebruik na het eerste bezoek (alleen via http of https). |
 | `assets/icons/` | App-iconen. |
 | `css/`, `js/` | Gereserveerd voor een eventuele toekomstige opsplitsing. Deze bestanden worden nu niet geladen. |
