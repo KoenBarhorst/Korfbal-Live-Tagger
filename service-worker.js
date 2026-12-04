@@ -1,6 +1,6 @@
-/* Korfbal Live Tagger 1.03122026.4.U - service worker */
+/* Korfbal Live Tagger 1.04122026.1.U - service worker */
 const CACHE_PREFIX='korfbal-live-tagger-';
-const CACHE=`${CACHE_PREFIX}1.03122026.4.U`;
+const CACHE=`${CACHE_PREFIX}1.04122026.1.U`;
 const CORE=['./','./index.html','./manifest.webmanifest','./assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/icons/icon-maskable-192.png','./assets/icons/icon-maskable-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith(CACHE_PREFIX)&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));});

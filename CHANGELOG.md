@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.04122026.1.U
+
+### Nieuw en verbeterd
+- Elke pagina van het spelersrapport (PDF) toont bovenaan de wedstrijd: beide ploegen, de uitslag en de datum, bijvoorbeeld *zaterdag 5 december 2026*. Bij een rapport over meerdere wedstrijden staan er het aantal wedstrijden en de periode.
+- Onderaan elke rapportpagina staat een korte uitleg van K, G, xG en Goals − xG. Is er een persoonlijk xG-profiel gebruikt, dan staat dat in die uitleg.
+- Bij een kans van de tegenstander staat onder de verdedigers de keuze **Onbekend**. Zo'n kans telt mee voor het team, het vak en de xG van Totaal tegen, maar niet voor een speler. In de CSV blijft de verdediger leeg.
+- Bij minder dan 3 kansen staat in de analyse en het rapport het aantal goals en kansen, bijvoorbeeld 1/2, in plaats van een percentage als 0% of 100%. In de zonekaarten krijgen zulke zones een neutrale grijze kleur.
+- Goals − xG kleurt groen als het gunstig is en rood als het ongunstig is. Bij Tegen is een plus ongunstig.
+- De zinnen bij **Wist je dat?** gebruiken aantallen en zijn neutraler geformuleerd.
+- Het blok **Datakwaliteit** gebruikt gewone taal en toont alleen wat aandacht nodig heeft.
+- Datums staan op het startscherm, in de analyse en in het rapport in Nederlandse notatie (05-12-2026). Koppen en meldingen tonen *1 wedstrijd* of *2 wedstrijden* in plaats van *wedstrijd(en)*.
+- De tabellen in het rapport hebben vaste kolombreedtes en de eerste kolom heet **Kanssoort**.
+- Houd je de tablet rechtop (weergave Tablet), dan staan de live statistieken onder het veld, met Vak A en Vak B naast elkaar. Liggend verandert er niets.
+- Het scoreverloop op de telefoon toont per moment drie regels: tijd en score, gebeurtenis en speler, en de details met een korte aanduiding (#1 in aanval, #1 pers., seconden).
+- Op een smal scherm, zoals een tablet die rechtop staat, staan de analysetabellen onder elkaar.
+
+### Opgelost
+- Op een tablet die rechtop stond, vielen **Undo**, **Highlight taggen**, **Vrije bal** en **Strafworp** achter de live statistieken. Dit zat ook al in eerdere versies.
+- In de analyse op een tablet die rechtop stond, vielen de kolommen xG en G-xG weg.
+- Het scoreverloop stak op tablet en telefoon iets buiten het scherm, en op de telefoon liepen de kop en de teksten door elkaar.
+- Het technische blok **Persoonlijke xG** staat niet meer op de spelerspagina's.
+- Het geschatte aantal pagina's bij **Rapport** klopt weer.
+
+### Ongewijzigd
+- De CSV-export (137 kolommen), de xG-berekening en de bestandsnamen zijn niet gewijzigd.
+- Liggend op de tablet, op de telefoon en in de weergave Normaal is het live scherm zelf niet veranderd.
+
 ## 1.03122026.4.U
 
 ### Opgelost
