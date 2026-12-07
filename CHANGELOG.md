@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.07122026.1.U
+
+### Opgelost
+- Aanvals- en verdedigingsminuten in de historische analyse en het rapport volgen de geregistreerde vakwissels en spelerswissels.
+- Spelers die na een kaart zonder vervanger uitvallen, tellen daarna niet meer mee voor de speelminuten.
+
+### Verbeterd
+- **Wist je dat?** toont aanvullende inzichten over schotvolgorde en aanvalstijd wanneer die gegevens beschikbaar zijn.
+
 ## 1.04122026.2.U
 
 ### Opgelost

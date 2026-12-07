@@ -1,6 +1,6 @@
 # Korfbal Live Tagger
 
-Versie 1.04122026.2.U
+Versie 1.07122026.1.U
 
 Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpunten, balbezit, wissels, time-outs, kaarten en highlights vast te leggen. Na de wedstrijd analyseer je één of meerdere wedstrijden, met xG (expected goals), heatmaps, scoreverloop en een afdrukbaar rapport.
 
@@ -14,6 +14,8 @@ Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpu
 6. Laad voor de analyse via **Historische wedstrijd(en) laden** de bestanden van één of meer wedstrijden. Onder **Rapport** maak je een PDF voor je spelers. Elke pagina toont bovenaan de wedstrijd (of bij meerdere wedstrijden de periode) en onderaan een korte uitleg van K, G, xG en Goals − xG. Bij minder dan 3 kansen staat buiten de zonekaarten goals/kansen, bijvoorbeeld 1/2. Zonekaarten tonen altijd percentages in de percentagestand; bij minder dan 3 kansen zijn die minder betrouwbaar en herkenbaar aan een sterretje en een grijze zone.
 
 Bij onderdelen met een i-knop staat uitleg in de app zelf.
+
+In de historische analyse en het rapport volgen aanval- en verdedigingsminuten de vakrol en geregistreerde wissels; onvolledige oudere bestanden kunnen afwijkingen geven. **Wist je dat?** toont aanvullende inzichten over schotvolgorde en aanvalstijd als die gegevens beschikbaar zijn.
 
 ## Gegevens en privacy
 
@@ -42,7 +44,7 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 | Pad | Inhoud |
 |---|---|
 | `index.html` | De volledige app. Opmaak en programmacode staan in dit ene bestand, zodat de app ook los en offline werkt. |
-| `Korfbal Live Tagger - Versie 1.04122026.2.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
+| `Korfbal Live Tagger - Versie 1.07122026.1.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
 | `manifest.webmanifest`, `service-worker.js` | Installeren als webapp en offline gebruik na het eerste bezoek (alleen via http of https). |
 | `assets/icons/` | App-iconen. |
 | `css/`, `js/` | Gereserveerd voor een eventuele toekomstige opsplitsing. Deze bestanden worden nu niet geladen. |
