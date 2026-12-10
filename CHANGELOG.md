@@ -1,5 +1,43 @@
 # Changelog
 
+## 1.10122026.5.U — 10 december 2026
+
+- Alle filters in de historische analyse volgen één vaste standaard: dezelfde labels, knophoogtes en kolommen.
+- Zones zijn ingedeeld in Weergave en Filters; xG gebruikt hetzelfde raster en de periodes heten overal Hele wedstrijd / 1e helft / 2e helft.
+- Keuzeknoppen tonen duidelijk de actieve keuze, ook bij Spelers (Beide/Dames/Heren).
+- Filters schalen mee: vier, twee of één kolom afhankelijk van de breedte; knoppen lopen niet meer over twee regels.
+
+## 1.10122026.4.U — 10 december 2026
+
+- De PDF-waarschuwing bij meerdere wedstrijden verschijnt pas bij Afdrukken / Opslaan als PDF.
+- Normaal, Tablet en Telefoon zijn visueel gecontroleerd: samenvattingstegels staan vier naast elkaar, filterknoppen overlappen niet meer en tabellen passen binnen de kaart.
+- Telefoon: nette hervat-/openknop, spelerskaarten, scrollbare spelerstabel, gestapelde heatmap en zones en een gebalanceerde navigatie.
+- Samenvoegen heeft een eigen icoon op het startscherm.
+
+## 1.10122026.3.U — 10 december 2026
+
+- Samengevoegde historische bestanden krijgen de lokale downloaddatum in de bestandsnaam.
+- De drie vaste startacties staan naast elkaar; de knop voor hervatten of openen van de afgelopen wedstrijd toont ook de wedstrijdgegevens.
+- Historische navigatie en zonefilters zijn rustiger en overzichtelijker ingedeeld.
+
+## 1.10122026.2.U — 10 december 2026
+
+- Wedstrijdbestanden en xG-profielen kunnen lokaal in één bestand worden samengevoegd en later opnieuw worden geladen.
+- Historische wedstrijdselectie toont datum, thuisteam, uitteam en score uitgelijnd, met het eigen team gemarkeerd.
+- Kleine keuzelijsten zijn knoppen geworden; de zonefilters en de titel in de bovenbalk zijn visueel verbeterd.
+- De app blijft als zelfstandig HTML-bestand beschikbaar.
+
+## 1.10122026.1.U — 10 december 2026
+
+### Vernieuwd
+- De vormgeving is bijgewerkt met Tractie-geïnspireerde kleurthema's, typografie, knoppen, kaarten en tabellen.
+- De historische analyse en het laden van historische bestanden zijn visueel overzichtelijker gemaakt.
+- De startillustratie, PWA-iconen en bestaande donker/licht-knop zijn behouden.
+
+### Behouden
+- De wedstrijdregistratie, analyses, xG-berekeningen, historische gegevens, lokale opslag, import en export zijn niet gewijzigd.
+- De zelfstandige HTML- en offline architectuur blijft behouden; er zijn geen externe packages toegevoegd.
+
 ## 1.07122026.1.U
 
 ### Opgelost

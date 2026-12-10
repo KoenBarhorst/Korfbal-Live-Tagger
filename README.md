@@ -1,8 +1,10 @@
 # Korfbal Live Tagger
 
-Versie 1.07122026.1.U
+Versie 1.10122026.5.U — 10 december 2026
 
 Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpunten, balbezit, wissels, time-outs, kaarten en highlights vast te leggen. Na de wedstrijd analyseer je één of meerdere wedstrijden, met xG (expected goals), heatmaps, scoreverloop en een afdrukbaar rapport.
+
+De vormgeving is vernieuwd volgens de gepubliceerde visuele richtlijnen van Tractie. De bestaande korfbalfunctionaliteit, berekeningen, gegevensopslag, import en export zijn behouden. Om de app zelfstandig en offline bruikbaar te houden, gebruikt deze release geen externe Tractie-package.
 
 ## Gebruik
 
@@ -12,6 +14,7 @@ Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpu
 4. In de rust staat boven het veld een herinnering om een back-up op te slaan.
 5. Download na afloop **Alles downloaden (.zip)**: de CSV, de back-up, het xG-profiel en een Excelbestand met de highlights. Een groen vinkje op een knop laat zien dat dat bestand na het einde van de wedstrijd al is gedownload.
 6. Laad voor de analyse via **Historische wedstrijd(en) laden** de bestanden van één of meer wedstrijden. Onder **Rapport** maak je een PDF voor je spelers. Elke pagina toont bovenaan de wedstrijd (of bij meerdere wedstrijden de periode) en onderaan een korte uitleg van K, G, xG en Goals − xG. Bij minder dan 3 kansen staat buiten de zonekaarten goals/kansen, bijvoorbeeld 1/2. Zonekaarten tonen altijd percentages in de percentagestand; bij minder dan 3 kansen zijn die minder betrouwbaar en herkenbaar aan een sterretje en een grijze zone.
+7. Via **Historische wedstrijden samenvoegen** kun je meerdere CSV-wedstrijden en JSON-xG-profielen selecteren en als één JSON-bestand downloaden. De bestandsnaam begint met de lokale datum van downloaden (`JJJJ-MM-DD`). Laad het bestand later via **Historische wedstrijd(en) laden**. Ook eerder samengevoegde bestanden kunnen worden toegevoegd. Het bundelbestand bevat wedstrijd- en spelergegevens: bewaar en deel het zorgvuldig. Oudere versies van de app kunnen dit bundelformaat niet inlezen.
 
 Bij onderdelen met een i-knop staat uitleg in de app zelf.
 
@@ -44,7 +47,7 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 | Pad | Inhoud |
 |---|---|
 | `index.html` | De volledige app. Opmaak en programmacode staan in dit ene bestand, zodat de app ook los en offline werkt. |
-| `Korfbal Live Tagger - Versie 1.07122026.1.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
+| `Korfbal Live Tagger - Versie 1.10122026.5.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
 | `manifest.webmanifest`, `service-worker.js` | Installeren als webapp en offline gebruik na het eerste bezoek (alleen via http of https). |
 | `assets/icons/` | App-iconen. |
 | `css/`, `js/` | Gereserveerd voor een eventuele toekomstige opsplitsing. Deze bestanden worden nu niet geladen. |
@@ -57,6 +60,20 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 
 ## Releasecontract
 
-- Een release bestaat uit `Korfbal-Live-Tagger-[versie].zip` met precies één hoofdmap `Korfbal-Live-Tagger-[versie]/`, plus de losse zelfstandige testversie `Korfbal Live Tagger - Versie [versie].html`.
-- De zelfstandige testversie is identiek aan `index.html` en staat ook in de ZIP.
+- Het releasearchief bevat de projectbestanden direct op het hoogste niveau, zoals in de oorspronkelijke projectmap.
+- Open de zelfstandige HTML-testversie of `index.html`; beide bevatten de volledige app en zijn identiek.
 - De wijzigingen per versie staan in [CHANGELOG.md](CHANGELOG.md) en in de app onder de i-knop rechtsboven.
+
+## Vormgeving en Tractie
+
+- De app gebruikt lokaal toegepaste, Tractie-geïnspireerde kleuren, typografie, knoppen, kaarten en tabellen.
+- De bestaande donker/licht-knop en de illustratie op de startpagina zijn behouden.
+- De officiële `@tractie`-packages zijn niet opgenomen. De app blijft één zelfstandig HTML-bestand en behoudt offline gebruik zonder buildstap of externe afhankelijkheden.
+- De Tractie-ontwikkelaarsdocumentatie vermeldt dat de officiële webpackages via de NS Azure Artifacts-feed beschikbaar zijn voor NS Azure-accounts met Reader-toegang tot het Tractie-project.
+
+## Testoverzicht
+
+- Browsercontrole: startscherm met een synthetische actieve en afgelopen wedstrijd gecontroleerd; hervatten opent de wedstrijd.
+- Historische analyse: een wedstrijdbestand geladen en de zonefilters en de weergave op verschillende schermbreedtes gecontroleerd.
+- Bundeldownload: datum in de bestandsnaam gecontroleerd rond een lokale jaarwisseling.
+- Niet volledig opnieuw getest: live-wedstrijdregistratie, wedstrijdexport, PDF-rapport en offline installatie.
