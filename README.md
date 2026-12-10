@@ -1,6 +1,6 @@
 # Korfbal Live Tagger
 
-Versie 1.10122026.5.U — 10 december 2026
+Versie 1.10122026.6.U — 10 december 2026
 
 Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpunten, balbezit, wissels, time-outs, kaarten en highlights vast te leggen. Na de wedstrijd analyseer je één of meerdere wedstrijden, met xG (expected goals), heatmaps, scoreverloop en een afdrukbaar rapport.
 
@@ -47,7 +47,7 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 | Pad | Inhoud |
 |---|---|
 | `index.html` | De volledige app. Opmaak en programmacode staan in dit ene bestand, zodat de app ook los en offline werkt. |
-| `Korfbal Live Tagger - Versie 1.10122026.5.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
+| `Korfbal Live Tagger - Versie 1.10122026.6.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
 | `manifest.webmanifest`, `service-worker.js` | Installeren als webapp en offline gebruik na het eerste bezoek (alleen via http of https). |
 | `assets/icons/` | App-iconen. |
 | `css/`, `js/` | Gereserveerd voor een eventuele toekomstige opsplitsing. Deze bestanden worden nu niet geladen. |

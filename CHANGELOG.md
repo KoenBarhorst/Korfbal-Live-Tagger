@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10122026.6.U — 10 december 2026
+
+- Telefoon: de titel staat vrij van de statusbalk en Dynamic Island; compacte topbalk met titel, info en thema op één rij en de weergaveknoppen eronder.
+- Telefoon: het live scherm past op één iPhone-scherm (o.a. iPhone 14 Pro Max); de onderste knoppenrij blijft boven de home-indicator.
+- Telefoon: Live statistieken (Vak A en Vak B) vallen niet meer onder de statusbalk en scrollen binnen het veilige schermgebied.
+
 ## 1.10122026.5.U — 10 december 2026
 
 - Alle filters in de historische analyse volgen één vaste standaard: dezelfde labels, knophoogtes en kolommen.
