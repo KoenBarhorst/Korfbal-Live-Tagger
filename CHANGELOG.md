@@ -14,6 +14,7 @@
   Dat geldt voor het startscherm, de instellingen, de wedstrijdvoorbereiding, de historische analyse (ook Seizoen, Heatmap en Rapport) en de dialogen. Kleuren, thema en huisstijl blijven zoals ze waren; er zijn geen NS-kleuren, -lettertypen of -logo's toegevoegd.
 - Live: de wedstrijd past in Normaal en Tablet nog steeds op één scherm. Daarom zijn daar alleen afrondingen en kleine teksten op de Tractie-schaal gebracht en blijft de compacte indeling. De telefoonweergave is ongewijzigd.
 - Licht thema: de knoppen Doelpunt (groen) en Mis (rood) bij het resultaat van een kans hebben weer hun kleur; ze werden door de algemene lichte knopkleur grijs.
+- Spelerkeuze bij een kans: bij de keuze van de speler na een kans kun je nu ook in de aanval Onbekend kiezen; zo'n kans telt mee voor het team en het vak (ook in xG, Detail, heatmap en historische analyse), maar niet voor een speler. Het poppetje staat links van de naam in een vaste kolom, zodat poppetjes en namen recht onder elkaar staan; dames hebben een lichtroze knop, heren een lichtblauwe en Onbekend een grijs poppetje.
 - Bewuste afwijkingen van Tractie: koppen zijn vet (700) omdat het systeemlettertype geen halfvet heeft; knoppen die (nog) niet kunnen worden gebruikt blijven uitgeschakeld als bescherming tegen vergissingen; de grote cijfers (score, klok) en de compacte live-tabel houden hun eigen maat.
 
 ## 1.21122026.2.U — 21 december 2026
