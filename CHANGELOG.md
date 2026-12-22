@@ -1,5 +1,44 @@
 # Changelog
 
+## 1.22122026.1.U — 22 december 2026
+
+- Deze versie bevat alles uit 1.21122026.1.U en 1.21122026.2.U. Beide versies blijven ongewijzigd beschikbaar, zodat je ze naast elkaar kunt bekijken.
+- Live: de live statistieken hebben een schakelaar **Totaal | Detail | Percentage** over de volle breedte onder de titel, met daaronder een korte uitleg van de gekozen weergave (bijvoorbeeld "doelpunten/kansen per kanssoort"). **Percentage** toont per speler het scorepercentage per kanssoort: Schot, Kort (doorloopbal/korte kans), Vrij (vrije bal) en Straf (strafworp), met een totaalregel voor Aanval en Verdediging. Werkt ook op het telefoonscherm Statistieken. De keuze wordt op het apparaat onthouden en komt niet in exports.
+- Opmaak: de hele app volgt de opmaakregels van het Tractie-ontwerpsysteem (alleen maten en vormen):
+  - vaste lettergrootten (12, 14, 16, 18-20 en 22-28 px) en regelhoogten; labels en koppen in zinsvorm in plaats van hoofdletters;
+  - afrondingen van 3 px (segment), 6 px (knoppen, velden) en 12 px (kaarten, tegels, dialogen, meldingen);
+  - knoppen en invoervelden van minimaal 44 px; kleine knoppen in de kop en de i-knopjes hebben een onzichtbaar aanraakvlak van minimaal 44 px;
+  - segmentknoppen met vette selectie (minimaal 40 px), tabbladen van 48 px met een lijn van 2 px, tabellen met een vette kop en een lijn van 1 px;
+  - dialogen met een voetregel en de hoofdactie rechts; meldingen verschijnen onder in het midden;
+  - een duidelijke focusrand, korte overgangen en geen overgangen bij de instelling minder beweging.
+  Dat geldt voor het startscherm, de instellingen, de wedstrijdvoorbereiding, de historische analyse (ook Seizoen, Heatmap en Rapport) en de dialogen. Kleuren, thema en huisstijl blijven zoals ze waren; er zijn geen NS-kleuren, -lettertypen of -logo's toegevoegd.
+- Live: de wedstrijd past in Normaal en Tablet nog steeds op één scherm. Daarom zijn daar alleen afrondingen en kleine teksten op de Tractie-schaal gebracht en blijft de compacte indeling. De telefoonweergave is ongewijzigd.
+- Bewuste afwijkingen van Tractie: koppen zijn vet (700) omdat het systeemlettertype geen halfvet heeft; knoppen die (nog) niet kunnen worden gebruikt blijven uitgeschakeld als bescherming tegen vergissingen; de grote cijfers (score, klok) en de compacte live-tabel houden hun eigen maat.
+
+## 1.21122026.2.U — 21 december 2026
+
+- Live: rustigere bolletjes in de strip onder het scorebord. Rood = aanval zonder schot, grijs = aanval met 1 tot 4+ schoten zonder doelpunt, groen = doelpunt. De historische analyse houdt de volledige kleuren.
+- Live (Normaal en Tablet): de strip toont de laatste 10 tot 20 afgeronde aanvallen per ploeg, zoveel als er passen. Na de rust staat er een streepje tussen de laatste aanval voor en de eerste aanval na de rust. Op de telefoon blijven het er 10.
+- Live: **Schoten per aanval** staat niet meer in de rechterkolom, maar onder **Meer > Schoten per aanval**.
+- Live: naast **Momentum** staat een i-knop. Die laat zien hoe het momentum is bepaald: de laatste 5 afgeronde aanvallen per ploeg, +1 per schot en +3 extra bij een doelpunt (maximaal 6 per aanval), met de punten per aanval en de regel voor de rode driehoek.
+- Live: de wedstrijd past in Normaal en Tablet op één scherm, ook op lage en smalle schermen zoals 1366×768 en 1024×768; het veld en de kolommen schalen mee. De telefoonweergave is ongewijzigd.
+- Live: de live statistieken hebben een schakelaar **Totaal | Detail**, in de rechterkolom en op het telefoonscherm Statistieken. Detail toont per speler doelpunten/kansen per kanssoort: Schot, Kort (doorloopbal/korte kans), Vrij (vrije bal) en Straf (strafworp), met een totaalregel per kanssoort voor Aanval en Verdediging. De keuze wordt op het apparaat onthouden en komt niet in exports.
+- Historisch: knop **Alles selecteren / Alles deselecteren** bij de wedstrijdkeuze.
+- Historisch: nieuwe pagina **Seizoen** met per speler de ontwikkeling van doelpunten, xG en persoonlijke xG (vanaf 4 wedstrijden), het beste en minste vak (doelsaldo per vak per wedstrijd) en de beste en minste wedstrijd.
+- PDF-rapport met meerdere wedstrijden: elke spelerspagina krijgt een lijngrafiek met doelpunten tegenover de persoonlijke xG per wedstrijd, met markering erboven of eronder. De zonekaarten onderaan staan links voor en rechts tegen, net als de rest van de pagina.
+- Opmaak: afstanden, afrondingen, typografie en schaduwen volgen de opmaakregels van het Tractie-ontwerpsysteem. Kleuren, thema en huisstijl blijven zoals ze waren; er zijn geen NS-kleuren, -lettertypen of -logo's toegevoegd.
+
+## 1.21122026.1.U — 21 december 2026
+
+- Nieuw: tabel **Schoten per aanval** in de live statistieken en in de historische teamanalyse. Per ploeg zie je hoeveel afgeronde aanvallen 0, 1, 2, 3 of 4+ schoten hadden, met aantal en percentage. Een lopende aanval telt pas mee als hij is afgerond.
+- Nieuw: gekleurde stippen per aanval (rood 0, oranje 1, lichtoranje 2, geel 3, lichtgeel 4+, groen bij een doelpunt) en een live strip met de laatste 10 afgeronde aanvallen per ploeg.
+- Nieuw: momentum over de laatste aanvallen, met een rode waarschuwingsdriehoek als de tegenstander duidelijk beter is. De waarschuwing gebruikt hysterese, zodat hij niet steeds aan en uit springt.
+- Oude bestanden zonder betrouwbare aanvalsgegevens tonen een duidelijke melding; er worden geen aanvallen verzonnen.
+- Scorebord: compacter; club en team staan op één regel en de xG-waarde kleurt groen als een ploeg meer scoort dan de xG, rood als hij minder scoort en grijs bij gelijk.
+- Het veld is alleen zichtbaar als de klok loopt. Bij pauze, time-out, rust en einde wedstrijd staat er een duidelijke melding.
+- Rechts boven Vrije bal en Strafworp staat het kopje **Kanssoort**, in dezelfde stijl als de kopjes links.
+- De letter g in de knoppen Eigen en Tegen wordt niet meer afgesneden.
+
 ## 1.10122026.6.U — 10 december 2026
 
 - Telefoon: de titel staat vrij van de statusbalk en Dynamic Island; compacte topbalk met titel, info en thema op één rij en de weergaveknoppen eronder.
