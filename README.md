@@ -4,13 +4,13 @@ Versie 1.22122026.1.U — 22 december 2026
 
 Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpunten, balbezit, wissels, time-outs, kaarten en highlights vast te leggen. Na de wedstrijd analyseer je één of meerdere wedstrijden, met xG (expected goals), heatmaps, scoreverloop en een afdrukbaar rapport.
 
-De vormgeving is vernieuwd volgens de gepubliceerde visuele richtlijnen van Tractie. De bestaande korfbalfunctionaliteit, berekeningen, gegevensopslag, import en export zijn behouden. Om de app zelfstandig en offline bruikbaar te houden, gebruikt deze release geen externe Tractie-package.
+De app is één zelfstandig HTML-bestand en werkt ook offline.
 
 ## Gebruik
 
 1. Open `index.html` in Safari, Chrome of Edge, of open de gepubliceerde GitHub Pages-site.
 2. Kies **Nieuwe wedstrijd starten** en doorloop de stappen Teams, Spelers, Opstelling en Start. Bij Start kies je welk vak als eerste in de aanval staat. De thuisploeg begint de 1e helft met de bal, de uitploeg de 2e helft.
-3. Tik tijdens de wedstrijd op het veld om een kans vast te leggen. Weet je bij een kans van de tegenstander niet wie verdedigde, kies dan **Onbekend**. De knoppen links staan in de groepen Klok, Wissels & kaarten en Overzicht. Houd je de tablet rechtop (weergave Tablet), dan staan de live statistieken onder het veld. Met **Totaal | Detail | Percentage** onder de titel van de live statistieken (ook op het telefoonscherm Statistieken) zie je per speler doelpunten/kansen per kanssoort (Detail) of het scorepercentage per kanssoort (Percentage): Schot, Kort (doorloopbal/korte kans), Vrij (vrije bal) en Straf (strafworp). Tijdens een helft blijft het scherm aan, als de browser dat ondersteunt.
+3. Tik tijdens de wedstrijd op het veld om een kans vast te leggen. Weet je niet wie de kans nam of (bij een kans van de tegenstander) wie verdedigde, kies dan **Onbekend**; zo'n kans telt mee voor het team en het vak, maar niet voor een speler. De knoppen links staan in de groepen Klok, Wissels & kaarten en Overzicht. Houd je de tablet rechtop (weergave Tablet), dan staan de live statistieken onder het veld. Met **Totaal | Detail | Percentage** onder de titel van de live statistieken (ook op het telefoonscherm Statistieken) zie je per speler doelpunten/kansen per kanssoort (Detail) of het scorepercentage per kanssoort (Percentage): Schot, Kort (doorloopbal/korte kans), Vrij (vrije bal) en Straf (strafworp). Tijdens een helft blijft het scherm aan, als de browser dat ondersteunt.
 4. In de rust staat boven het veld een herinnering om een back-up op te slaan.
 5. Download na afloop **Alles downloaden (.zip)**: de CSV, de back-up, het xG-profiel en een Excelbestand met de highlights. Een groen vinkje op een knop laat zien dat dat bestand na het einde van de wedstrijd al is gedownload.
 6. Laad voor de analyse via **Historische wedstrijd(en) laden** de bestanden van één of meer wedstrijden. Onder **Rapport** maak je een PDF voor je spelers. Elke pagina toont bovenaan de wedstrijd (of bij meerdere wedstrijden de periode) en onderaan een korte uitleg van K, G, xG en Goals − xG. Bij minder dan 3 kansen staat buiten de zonekaarten goals/kansen, bijvoorbeeld 1/2. Zonekaarten tonen altijd percentages in de percentagestand; bij minder dan 3 kansen zijn die minder betrouwbaar en herkenbaar aan een sterretje en een grijze zone.
@@ -79,14 +79,12 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 - Open de zelfstandige HTML-testversie of `index.html`; beide bevatten de volledige app en zijn identiek.
 - De wijzigingen per versie staan in [CHANGELOG.md](CHANGELOG.md) en in de app onder de i-knop rechtsboven.
 
-## Vormgeving en Tractie
+## Vormgeving
 
-- De app gebruikt lokaal toegepaste, Tractie-geïnspireerde kleuren, typografie, knoppen, kaarten en tabellen.
-- Vanaf versie 1.21122026.2.U volgen afstanden, afrondingen, lettergrootten en schaduwen de waarden van het Tractie-ontwerpsysteem. Er zijn geen NS-kleuren, NS-lettertypen of NS-logo's toegevoegd.
-- Vanaf versie 1.22122026.1.U geldt dat voor de hele app: ook knoppen, segmentknoppen, tabbladen, invoervelden, kaarten, tabellen, dialogen, meldingen en de historische analyse volgen de Tractie-opmaak (maten, vormen en lettergrootten, niet de kleuren). Labels staan in zinsvorm in plaats van hoofdletters. In de live wedstrijd (Normaal/Tablet) blijft de compacte indeling zodat alles op één scherm past.
-- De bestaande donker/licht-knop en de illustratie op de startpagina zijn behouden.
-- De officiële `@tractie`-packages zijn niet opgenomen. De app blijft één zelfstandig HTML-bestand en behoudt offline gebruik zonder buildstap of externe afhankelijkheden.
-- De Tractie-ontwikkelaarsdocumentatie vermeldt dat de officiële webpackages via de NS Azure Artifacts-feed beschikbaar zijn voor NS Azure-accounts met Reader-toegang tot het Tractie-project.
+- Rustige, goed leesbare opmaak met grote knoppen en invoervelden, vaste lettergrootten en labels in zinsvorm.
+- Donker en licht thema via de knop rechtsboven; de illustratie op de startpagina is behouden.
+- In de live wedstrijd (Normaal en Tablet) is de indeling compact, zodat alles op één scherm past. De telefoonweergave heeft een eigen indeling.
+- De app is één zelfstandig HTML-bestand en werkt offline, zonder buildstap of externe afhankelijkheden.
 
 ## Testoverzicht
 
