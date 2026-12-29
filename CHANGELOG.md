@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.29122026.1.U — 29 december 2026
+
+### Algemeen
+
+- Nieuwe optie voor oefenwedstrijden en toernooien met een eigen aantal helften en een eigen speeltijd per helft.
+
+### Wedstrijd
+
+- Bij **Nieuwe wedstrijd starten** kun je onder **Extra gegevens** **Oefenwedstrijd / toernooi** aanvinken. Je kiest dan het aantal helften (1, 2, 3 of 4) en de speeltijd per helft (1 tot 60 minuten). Bij Speelduur staat de gekozen indeling, bijvoorbeeld *1 helft van 20 min*.
+- Met **Kant per helft zelf kiezen** geef je bij de start van elke volgende helft aan aan welke kant van het veld jouw team aanvalt. Zonder vinkje wisselt de kant automatisch na elke helft.
+- Bij één helft verschijnt aan het eind meteen **Einde wedstrijd**, zonder rust. Bij 3 of 4 helften volgen na elke rust **Start 3e helft** en **Start 4e helft**. De thuisploeg begint de oneven helften met de bal, de uitploeg de even helften.
+- Via **Meer** kun je een helft van een oefenwedstrijd ook eerder beëindigen.
+- Het scorebord, het wedstrijdverloop, Schoten per aanval en de highlights tonen het juiste helftnummer, ook bij 3 of 4 helften. Een wedstrijd die in de 1e helft eindigt, toont geen rust meer in het wedstrijdverloop.
+- In de heatmap vallen bij 3 of 4 helften helft 1 en 2 onder **1e helft** en helft 3 en 4 onder **2e helft**.
+
+### Historische wedstrijdanalyse
+
+- Wedstrijden met 1, 3 of 4 helften worden ingelezen met het juiste helftnummer in het wedstrijdverloop.
+- Bij wedstrijden met 3 of 4 helften vallen in de heatmap, het xG-overzicht en de vakanalyse helft 1 en 2 onder **1e helft** en helft 3 en 4 onder **2e helft**.
+
 ## 1.22122026.1.U — 22 december 2026
 
 ### Algemeen

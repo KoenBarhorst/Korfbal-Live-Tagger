@@ -1,6 +1,6 @@
 # GitHub Pages-handleiding
 
-Zo publiceer je Korfbal Live Tagger 1.22122026.1.U als website via GitHub Pages.
+Zo publiceer je Korfbal Live Tagger 1.29122026.1.U als website via GitHub Pages.
 
 ## Eenmalig instellen
 

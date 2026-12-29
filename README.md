@@ -1,6 +1,6 @@
 # Korfbal Live Tagger
 
-Versie 1.22122026.1.U — 22 december 2026
+Versie 1.29122026.1.U — 29 december 2026
 
 Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpunten, balbezit, wissels, time-outs, kaarten en highlights vast te leggen. Na de wedstrijd analyseer je één of meerdere wedstrijden, met xG (expected goals), heatmaps, scoreverloop en een afdrukbaar rapport.
 
@@ -10,6 +10,7 @@ De app is één zelfstandig HTML-bestand en werkt ook offline.
 
 1. Open `index.html` in Safari, Chrome of Edge, of open de gepubliceerde GitHub Pages-site.
 2. Kies **Nieuwe wedstrijd starten** en doorloop de stappen Teams, Spelers, Opstelling en Start. Bij Start kies je welk vak als eerste in de aanval staat. De thuisploeg begint de 1e helft met de bal, de uitploeg de 2e helft.
+   Speel je een oefenwedstrijd of toernooi, vink dan onder **Extra gegevens** **Oefenwedstrijd / toernooi** aan en kies het aantal helften (1 tot 4) en de speeltijd per helft (1 tot 60 minuten). Met **Kant per helft zelf kiezen** geef je bij elke volgende helft aan aan welke kant jouw team aanvalt; anders wisselt de kant automatisch. Bij één helft eindigt de wedstrijd zonder rust; bij meer helften begint de thuisploeg de oneven helften met de bal en de uitploeg de even helften. In de heatmap en de historische analyse vallen bij 3 of 4 helften helft 1 en 2 onder 1e helft en helft 3 en 4 onder 2e helft.
 3. Tik tijdens de wedstrijd op het veld om een kans vast te leggen. Weet je niet wie de kans nam of (bij een kans van de tegenstander) wie verdedigde, kies dan **Onbekend**; zo'n kans telt mee voor het team en het vak, maar niet voor een speler. De knoppen links staan in de groepen Klok, Wissels & kaarten en Overzicht. Houd je de tablet rechtop (weergave Tablet), dan staan de live statistieken onder het veld. Met **Totaal | Detail | Percentage** onder de titel van de live statistieken (ook op het telefoonscherm Statistieken) zie je per speler doelpunten/kansen per kanssoort (Detail) of het scorepercentage per kanssoort (Percentage): Schot, Kort (doorloopbal/korte kans), Vrij (vrije bal) en Straf (strafworp). Tijdens een helft blijft het scherm aan, als de browser dat ondersteunt.
 4. In de rust staat boven het veld een herinnering om een back-up op te slaan.
 5. Download na afloop **Alles downloaden (.zip)**: de CSV, de back-up, het xG-profiel en een Excelbestand met de highlights. Een groen vinkje op een knop laat zien dat dat bestand na het einde van de wedstrijd al is gedownload.
@@ -62,7 +63,7 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 | Pad | Inhoud |
 |---|---|
 | `index.html` | De volledige app. Opmaak en programmacode staan in dit ene bestand, zodat de app ook los en offline werkt. |
-| `Korfbal Live Tagger - Versie 1.22122026.1.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
+| `Korfbal Live Tagger - Versie 1.29122026.1.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
 | `manifest.webmanifest`, `service-worker.js` | Installeren als webapp en offline gebruik na het eerste bezoek (alleen via http of https). |
 | `assets/icons/` | App-iconen. |
 | `css/`, `js/` | Gereserveerd voor een eventuele toekomstige opsplitsing. Deze bestanden worden nu niet geladen. |
