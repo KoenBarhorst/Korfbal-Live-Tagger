@@ -1,6 +1,6 @@
 # Installeren als webapp
 
-Korfbal Live Tagger 1.29122026.1.U kun je als app op je beginscherm of bureaublad zetten. Gebruik daarvoor de gepubliceerde site (zie [GITHUB-PAGES-HANDLEIDING.md](GITHUB-PAGES-HANDLEIDING.md)).
+Korfbal Live Tagger 1.29122026.2.U kun je als app op je beginscherm of bureaublad zetten. Gebruik daarvoor de gepubliceerde site (zie [GITHUB-PAGES-HANDLEIDING.md](GITHUB-PAGES-HANDLEIDING.md)).
 
 ## iPhone en iPad (Safari)
 

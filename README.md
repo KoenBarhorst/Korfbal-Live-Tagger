@@ -1,6 +1,6 @@
 # Korfbal Live Tagger
 
-Versie 1.29122026.1.U — 29 december 2026
+Versie 1.29122026.2.U — 29 december 2026
 
 Korfbal Live Tagger is een webapp om tijdens een korfbalwedstrijd kansen, doelpunten, balbezit, wissels, time-outs, kaarten en highlights vast te leggen. Na de wedstrijd analyseer je één of meerdere wedstrijden, met xG (expected goals), heatmaps, scoreverloop en een afdrukbaar rapport.
 
@@ -10,8 +10,9 @@ De app is één zelfstandig HTML-bestand en werkt ook offline.
 
 1. Open `index.html` in Safari, Chrome of Edge, of open de gepubliceerde GitHub Pages-site.
 2. Kies **Nieuwe wedstrijd starten** en doorloop de stappen Teams, Spelers, Opstelling en Start. Bij Start kies je welk vak als eerste in de aanval staat. De thuisploeg begint de 1e helft met de bal, de uitploeg de 2e helft.
-   Speel je een oefenwedstrijd of toernooi, vink dan onder **Extra gegevens** **Oefenwedstrijd / toernooi** aan en kies het aantal helften (1 tot 4) en de speeltijd per helft (1 tot 60 minuten). Met **Kant per helft zelf kiezen** geef je bij elke volgende helft aan aan welke kant jouw team aanvalt; anders wisselt de kant automatisch. Bij één helft eindigt de wedstrijd zonder rust; bij meer helften begint de thuisploeg de oneven helften met de bal en de uitploeg de even helften. In de heatmap en de historische analyse vallen bij 3 of 4 helften helft 1 en 2 onder 1e helft en helft 3 en 4 onder 2e helft.
-3. Tik tijdens de wedstrijd op het veld om een kans vast te leggen. Weet je niet wie de kans nam of (bij een kans van de tegenstander) wie verdedigde, kies dan **Onbekend**; zo'n kans telt mee voor het team en het vak, maar niet voor een speler. De knoppen links staan in de groepen Klok, Wissels & kaarten en Overzicht. Houd je de tablet rechtop (weergave Tablet), dan staan de live statistieken onder het veld. Met **Totaal | Detail | Percentage** onder de titel van de live statistieken (ook op het telefoonscherm Statistieken) zie je per speler doelpunten/kansen per kanssoort (Detail) of het scorepercentage per kanssoort (Percentage): Schot, Kort (doorloopbal/korte kans), Vrij (vrije bal) en Straf (strafworp). Tijdens een helft blijft het scherm aan, als de browser dat ondersteunt.
+   De wedstrijdgegevens staan in een menu met de onderdelen Teams, Wedstrijd, Speelduur, Registratie en regels, Competitie en locatie en Notities en wedstrijd-ID; met **Volgende** ga je naar het volgende onderdeel. Teams en Wedstrijd zijn verplicht, de rest staat al goed of is optioneel.
+   Speel je een oefenwedstrijd of toernooi, vink dan onder **Speelduur** **Oefenwedstrijd / toernooi** aan en kies het aantal helften (1 tot 4) en de speeltijd per helft (1 tot 60 minuten). Met **Kant per helft zelf kiezen** geef je bij elke volgende helft aan aan welke kant jouw team aanvalt; anders wisselt de kant automatisch. Bij één helft eindigt de wedstrijd zonder rust; bij meer helften begint de thuisploeg de oneven helften met de bal en de uitploeg de even helften. In de heatmap en de historische analyse vallen bij 3 of 4 helften helft 1 en 2 onder 1e helft en helft 3 en 4 onder 2e helft.
+3. Tik tijdens de wedstrijd op het veld om een kans vast te leggen. Weet je niet wie de kans nam of (bij een kans van de tegenstander) wie verdedigde, kies dan **Onbekend**; zo'n kans telt mee voor het team en het vak, maar niet voor een speler. De knoppen links staan in de groepen Klok, Wissels & kaarten en Overzicht. Houd je de tablet rechtop, dan staan de live statistieken onder het veld (in Normaal alleen als ze er niet naast passen). Met **Totaal | Detail | Percentage** onder de titel van de live statistieken (ook op het telefoonscherm Statistieken) zie je per speler doelpunten/kansen per kanssoort (Detail) of het scorepercentage per kanssoort (Percentage): Schot, Kort (doorloopbal/korte kans), Vrij (vrije bal) en Straf (strafworp). Tijdens een helft blijft het scherm aan, als de browser dat ondersteunt.
 4. In de rust staat boven het veld een herinnering om een back-up op te slaan.
 5. Download na afloop **Alles downloaden (.zip)**: de CSV, de back-up, het xG-profiel en een Excelbestand met de highlights. Een groen vinkje op een knop laat zien dat dat bestand na het einde van de wedstrijd al is gedownload.
 6. Laad voor de analyse via **Historische wedstrijd(en) laden** de bestanden van één of meer wedstrijden. Onder **Rapport** maak je een PDF voor je spelers. Elke pagina toont bovenaan de wedstrijd (of bij meerdere wedstrijden de periode) en onderaan een korte uitleg van K, G, xG en Goals − xG. Bij minder dan 3 kansen staat buiten de zonekaarten goals/kansen, bijvoorbeeld 1/2. Zonekaarten tonen altijd percentages in de percentagestand; bij minder dan 3 kansen zijn die minder betrouwbaar en herkenbaar aan een sterretje en een grijze zone.
@@ -63,7 +64,7 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 | Pad | Inhoud |
 |---|---|
 | `index.html` | De volledige app. Opmaak en programmacode staan in dit ene bestand, zodat de app ook los en offline werkt. |
-| `Korfbal Live Tagger - Versie 1.29122026.1.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
+| `Korfbal Live Tagger - Versie 1.29122026.2.U.html` | Zelfstandige testversie, identiek aan `index.html`. |
 | `manifest.webmanifest`, `service-worker.js` | Installeren als webapp en offline gebruik na het eerste bezoek (alleen via http of https). |
 | `assets/icons/` | App-iconen. |
 | `css/`, `js/` | Gereserveerd voor een eventuele toekomstige opsplitsing. Deze bestanden worden nu niet geladen. |
@@ -84,12 +85,12 @@ Het bestand gebruikt een puntkomma als scheidingsteken en UTF-8 met BOM, zodat E
 
 - Rustige, goed leesbare opmaak met grote knoppen en invoervelden, vaste lettergrootten en labels in zinsvorm.
 - Donker en licht thema via de knop rechtsboven; de illustratie op de startpagina is behouden.
-- In de live wedstrijd (Normaal en Tablet) is de indeling compact, zodat alles op één scherm past. De telefoonweergave heeft een eigen indeling.
+- In de live wedstrijd (Normaal en Tablet) is de indeling compact, zodat alles op één scherm past. De app past zich aan de hoogte en breedte van het scherm aan, ook op iPad (staand en liggend). De telefoonweergave heeft een eigen indeling.
 - De app is één zelfstandig HTML-bestand en werkt offline, zonder buildstap of externe afhankelijkheden.
 
 ## Testoverzicht
 
-- Geautomatiseerd getest in Chromium (Playwright) in de weergaven Normaal (1366×900), Tablet staand (820×1180) en liggend (1180×820) en Telefoon (430×932 en 390×844).
+- Geautomatiseerd getest in Chromium (Playwright) in de weergaven Normaal (1366×900), Tablet staand (820×1180) en liggend (1180×820) en Telefoon (430×932 en 390×844). De schermpassing is daarnaast gecontroleerd op de zichtbare Safari-schermmaten van iPad mini, iPad, iPad Air, iPad Pro 11" en 13" (staand en liggend).
 - Live: wedstrijdstart, kansen, doelpunten, balverlies, onderschepping, vrije bal, undo, pauze, time-out, rust, tweede helft, einde wedstrijd en herladen; Schoten per aanval (onder Meer), stippen, strip met ruststreep, momentum en waarschuwing gecontroleerd. In Normaal en Tablet past de live wedstrijd op één scherm.
 - Historisch: Alles selecteren, de seizoenspagina en de lijngrafiek in het PDF-rapport gecontroleerd met een seizoen van 6 wedstrijden.
 - Historisch: CSV- en back-upimport geven dezelfde aanvalsanalyse als live; een bestand zonder aanvalsregels toont de melding. Het rapport (PDF), de CSV-export, de back-up en de ZIP zijn ongewijzigd ten opzichte van de vorige versie.

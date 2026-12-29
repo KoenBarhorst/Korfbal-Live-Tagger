@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.29122026.2.U — 29 december 2026
+
+### Algemeen
+
+- De app past zich beter aan het scherm aan, in de hoogte en de breedte, ook op iPad (staand en liggend), zonder schuifbalken.
+
+### Wedstrijd
+
+- De wedstrijdgegevens bij **Nieuwe wedstrijd starten** staan nu in een overzichtelijk menu met de onderdelen **Teams**, **Wedstrijd**, **Speelduur**, **Registratie en regels**, **Competitie en locatie** en **Notities en wedstrijd-ID**. Per onderdeel zie je in één regel wat er is ingevuld; Teams en Wedstrijd krijgen een vinkje zodra ze compleet zijn.
+- Met **Volgende** ga je naar het volgende onderdeel. Klopt er iets niet, dan opent het onderdeel met het veld dat aandacht nodig heeft.
+- **Oefenwedstrijd / toernooi** staat nu onder **Speelduur**.
+- Op de telefoon klap je elk onderdeel open en dicht.
+- In de weergave Normaal staan de live statistieken onder het veld als het scherm daarvoor te smal is, bijvoorbeeld een iPad die rechtop staat.
+
+### Historische wedstrijdanalyse
+
+- De spelerstabel, de tijdlijn van het scoreverloop en de seizoenstabel passen nu ook op een iPad die rechtop staat.
+
 ## 1.29122026.1.U — 29 december 2026
 
 ### Algemeen
